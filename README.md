@@ -6,6 +6,10 @@ This repository contains the design and content for a greeting card celebrating 
 
 ---
 
+![Animated construction of the greeting card elements](Explanations/explode.gif)
+
+---
+
 ![Final Render](FinalRender1.png)
 
 ![Final Render](FinalRender2.png)
